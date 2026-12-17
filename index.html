@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Um Comunista Anônimo</title>
+<style>
+:root{--bg:#111;--panel:#1b1b1b;--red:#c8102e;--red2:#8f0b21;--text:#f2ede6;--muted:#b8b0a4;--line:#333}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif}
+header{background:linear-gradient(180deg,#1a0508,#111);border-bottom:4px solid var(--red);padding:42px 20px 26px;text-align:center}
+.sickle{font-size:54px;color:var(--red);line-height:1}h1{margin:8px 0 4px;font-size:38px;letter-spacing:.5px}
+.bio{color:var(--muted);font-style:italic;max-width:640px;margin:8px auto}.autor{color:var(--muted);font-size:15px}
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}nav a{color:var(--text);text-decoration:none;border:1px solid var(--line);padding:8px 16px;border-radius:999px;font-family:Arial,sans-serif;font-size:14px}nav a:hover{border-color:var(--red);color:#fff}
+.navlabel{font-family:Arial,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:20px 0 2px}
+nav.interno a{background:var(--red);border-color:var(--red);color:#fff;font-weight:bold}
+nav.interno a:hover{background:var(--red2)}
+nav.externo a{border-style:dashed}
+.filters{position:sticky;top:0;background:rgba(17,17,17,.96);border-bottom:1px solid var(--line);padding:14px 20px;z-index:5;font-family:Arial,sans-serif}
+.filters .row{max-width:1100px;margin:auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+select,input{background:#222;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-size:14px}
+input{flex:1;min-width:180px}.count{color:var(--muted);font-size:13px}
+main{max-width:1100px;margin:auto;padding:28px 20px 60px}
+h2.veiculo{font-size:26px;border-left:6px solid var(--red);padding-left:12px;margin:36px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--red)}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#222}
+.card .body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.meta{font-family:Arial,sans-serif;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
+.card h3{margin:0;font-size:21px;line-height:1.3}.card p{margin:0;color:var(--muted);line-height:1.5;font-size:15px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}.tag{font-family:Arial,sans-serif;font-size:11px;border:1px solid var(--red2);color:#ff8fa0;border-radius:999px;padding:3px 9px}
+.card a.ler{color:#fff;background:var(--red);text-decoration:none;text-align:center;padding:11px;border-radius:9px;font-family:Arial,sans-serif;font-weight:bold;font-size:14px}
+.card a.ler:hover{background:var(--red2)}
+.card.soon{border-style:dashed}.soonbox{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,#191919,#191919 12px,#1e1e1e 12px,#1e1e1e 24px);color:var(--muted);font-family:Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+
+main section{border-radius:18px;padding:8px 22px 26px;margin:26px 0;border:1px solid var(--line)}
+section[data-section="Brasil de Fato"]{background:linear-gradient(160deg,#2a0a10,#171717 65%)}
+section[data-section="Sul21"]{background:linear-gradient(160deg,#0d1b2a,#171717 65%)}
+section#leituras{background:repeating-linear-gradient(0deg,#1c1710,#1c1710 34px,#1a150e 34px,#1a150e 35px)}
+section#ideias{background:linear-gradient(160deg,#0e2417,#171717 65%)}
+section#cultura{background:linear-gradient(160deg,#1d1030,#171717 65%)}
+section#sobre{background:#161616}
+footer{border-top:1px solid var(--line);padding:26px 20px;text-align:center;color:var(--muted);font-size:14px}
+.hidden{display:none!important}
+@media(max-width:560px){h1{font-size:29px}.grid{grid-template-columns:1fr}}
+</style></head><body>
+<header>
+<div class="sickle">☭</div>
+<h1>Um Comunista Anônimo</h1>
+<p class="bio">“Vida longa à confiança fraterna e à luta conjunta dos trabalhadores de todos os países no grande esforço de sobrepujar o Capital!” (Lênin) ☭</p>
+<p class="navlabel">Nesta página</p>
+<nav class="interno"><a href="#publicacoes">↓ Publicações</a><a href="#leituras">↓ Leituras iniciais</a><a href="#ideias">↓ Ideias legislativas</a><a href="#cultura">↓ Cultura</a><a href="#sobre">↓ Sobre</a></nav>
+<p class="navlabel">Fora daqui</p>
+<nav class="externo"><a href="https://instagram.com/um_comunista_anonimo" target="_blank" rel="noopener">Instagram ☭ ↗</a><a href="https://www.facebook.com/profile.php?id=61595679321649" target="_blank" rel="noopener">Facebook ↗</a><a href="https://x.com/um_comunista_an" target="_blank" rel="noopener">X ↗</a><a href="https://letterboxd.com/um_comunista_an/lists/" target="_blank" rel="noopener">Letterboxd ☭ ↗</a></nav>
+</header>
+<div class="filters"><div class="row">
+<select id="f-veiculo"><option value="">Tudo</option><option value="artigo">Artigos</option><option value="leitura">Leituras iniciais</option><option value="ideia">Ideias legislativas</option><option value="cultura">Cultura</option><option>Brasil de Fato</option><option>Sul21</option></select>
+<select id="f-tema"><option value="">Todos os temas</option><option>Meio ambiente</option><option>Trabalhadores</option><option>Ajuste fiscal</option><option>Porto Alegre</option><option>Militarismo</option><option>Soberania digital</option><option>Democracia</option><option>Cinema</option><option>Teoria</option></select>
+<select id="f-ano"><option value="">Todos os anos</option><option>2026</option></select>
+<select id="f-ordem"><option value="recente">Mais recentes</option><option value="antigo">Mais antigos</option></select>
+<input id="f-busca" type="search" placeholder="Buscar por título ou tema...">
+<span class="count" id="count"></span>
+</div></div>
+<main id="publicacoes">
+<section data-section="Brasil de Fato"><h2 class="veiculo">Brasil de Fato</h2><div class="grid" id="grid-bdf"></div></section>
+<section data-section="Sul21"><h2 class="veiculo">Sul21</h2><div class="grid" id="grid-sul21"></div></section>
+<section id="leituras"><h2 class="veiculo">Leituras iniciais sobre comunismo</h2><div class="grid"><article class="card item" data-tipo="leitura" data-temas="Teoria" data-ano="" data-data=""><div class="body"><div class="meta">Leitura inicial · PDF</div><h3>Do Socialismo Utópico ao Científico</h3><p>Friedrich Engels</p><div class="tags"><span class="tag">PDF no site em breve</span></div></div></article><article class="card item" data-tipo="leitura" data-temas="Teoria" data-ano="" data-data=""><div class="body"><div class="meta">Leitura inicial · PDF</div><h3>O Manifesto do Partido Comunista</h3><p>Karl Marx e Friedrich Engels</p><div class="tags"><span class="tag">PDF no site em breve</span></div></div></article><article class="card item" data-tipo="leitura" data-temas="Teoria" data-ano="" data-data=""><div class="body"><div class="meta">Leitura inicial · PDF</div><h3>O Estado e a Revolução</h3><p>Vladimir Lênin</p><div class="tags"><span class="tag">PDF no site em breve</span></div></div></article></div></section>
+<section id="ideias"><h2 class="veiculo">Ideias legislativas que propus</h2><div class="grid"><article class="card item" data-tipo="ideia" data-temas="Democracia|Trabalhadores" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Direito de preferência operária e adjudicação de empresas devedoras a trabalhadores</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=257043" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia|Soberania digital" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Educação Digital: banimento de Big Techs e adoção de softwares livres nas escolas</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=258449" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Soberania Sanitária: proteção estrita e pública de dados de saúde do SUS</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=258401" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia|Soberania digital" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Soberania Digital: migração de órgãos públicos para infraestrutura e softwares livres</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=258399" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia|Soberania digital" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>IA Soberana Nacional: modelos públicos de código aberto na ciência e saúde</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=258447" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia|Soberania digital|Trabalhadores" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Fim da Uberização: empresa pública digital de transporte e direitos plenos</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=258448" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia|Soberania digital" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Internet Soberana: estatização da infraestrutura de telecomunicações</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=258451" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia|Soberania digital" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Democratização da Informação: rede social pública e fim dos algoritmos de vício</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=258400" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia|Trabalhadores" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Lei da Mobilidade Popular: tarifa zero universal e transporte como direito</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=254033" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia|Ajuste fiscal" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Alinhamento democrático do Banco Central e fim do mandato fixo de diretores</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=257047" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia|Ajuste fiscal" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Controle social do COPOM e transparência nas decisões da taxa de juros</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=257068" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia|Ajuste fiscal" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Inclusão obrigatória de metas de emprego e crescimento nas decisões do Banco Central</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=257046" target="_blank" rel="noopener">Apoiar a ideia</a></div></article><article class="card item" data-tipo="ideia" data-temas="Democracia" data-ano="" data-data=""><div class="body"><div class="meta">Portal e-Cidadania · Senado Federal</div><h3>Lei de Reestatização da BR Distribuidora: retomada do monopólio sob controle operário</h3><a class="ler" href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=254034" target="_blank" rel="noopener">Apoiar a ideia</a></div></article></div></section>
+<section id="cultura"><h2 class="veiculo">Cultura</h2><div class="grid">
+<article class="card item" data-tipo="cultura" data-temas="Cinema" data-ano="" data-data=""><div class="body"><div class="meta">Cinema</div><h3>Minhas listas no Letterboxd ☭</h3><p>Listas e resenhas de cinema sob uma ótica materialista e histórica.</p><a class="ler" href="https://letterboxd.com/um_comunista_an/lists/" target="_blank" rel="noopener">Ver listas</a></div></article>
+<article class="card item" data-tipo="cultura" data-temas="" data-ano="" data-data=""><div class="body"><div class="meta">WhatsApp</div><h3>Minhas figurinhas para WhatsApp</h3><p>Pacote de figurinhas do perfil para usar nas conversas.</p><a class="ler" href="https://sticker.ly/s/2SYHTH" target="_blank" rel="noopener">Baixar figurinhas</a></div></article>
+</div></section>
+<section id="sobre"><h2 class="veiculo">Sobre</h2><p style="color:var(--muted);line-height:1.6">Espaço de reflexões políticas, crítica cultural e análises sob uma ótica materialista e histórica. Aqui ficam reunidos, em um só lugar, os textos publicados, as leituras iniciais, as ideias legislativas propostas e os demais trabalhos do perfil, sem depender de plataforma de terceiros. Comentários, críticas e sugestões de tema são bem-vindos pelo Instagram.</p></section>
+</main>
+<footer>Um Comunista Anônimo · Porto Alegre</footer>
+<script>
+const artigos=[
+{veiculo:"Brasil de Fato",titulo:"Austeridade para o povo, privilégio para a cúpula militar: o rombo de R$ 53 bilhões",sub:"A conta seletiva: como a austeridade poupa a cúpula militar enquanto penaliza a classe trabalhadora",data:"2026-12-09",dataFmt:"9 de dezembro de 2026",url:"https://www.brasildefato.com.br/2026/12/09/austeridade-para-o-povo-privilegio-para-a-cupula-militar-o-rombo-de-r-53-bilhoes/",img:"https://www.brasildefato.com.br/wp-content/uploads/2025/12/ana-paulo-pinto-agencia-brasil-960x540-1.webp",temas:["Ajuste fiscal","Militarismo","Trabalhadores"]},
+{veiculo:"Brasil de Fato",titulo:"A seca fabricada no Guaíba: o sucateamento do Dmae, a mercantilização da água e a ofensiva rentista sobre Porto Alegre",sub:"Por trás do discurso da ineficiência estatal opera um projeto deliberado de sabotagem administrativa",data:"2026-12-06",dataFmt:"6 de dezembro de 2026",url:"https://www.brasildefato.com.br/2026/12/06/a-seca-fabricada-no-guaiba-o-sucateamento-do-dmae-a-mercantilizacao-da-agua-e-a-ofensiva-rentista-sobre-porto-alegre/",img:"https://www.brasildefato.com.br/wp-content/uploads/2026/07/imageprocessing20230927-11510-72dxbw-4c232f3d.webp",temas:["Meio ambiente","Porto Alegre","Trabalhadores"]},
+{veiculo:"Brasil de Fato",titulo:"A ilusão dos bilhões da CMPC: quem ganha e quem paga pelo Projeto Natureza no RS?",sub:"Alta automação fabril, terceirização florestal e destruição da pesca artesanal são marcas do megaprojeto",data:"2026-11-25",dataFmt:"25 de novembro de 2026",url:"https://www.brasildefato.com.br/2026/11/25/a-ilusao-dos-bilhoes-da-cmpc-quem-ganha-e-quem-paga-pelo-projeto-natureza-no-rs/",img:"https://www.brasildefato.com.br/wp-content/uploads/2026/11/58688343528e6646d2f348-ec4a4c47.webp",temas:["Meio ambiente","Trabalhadores"]},
+{veiculo:"Brasil de Fato",titulo:"O fio da tesoura: o ajuste fiscal, os limites do reformismo e a urgência da luta de classes",sub:"Resistência ao arrocho fiscal precisa ser construída nas ruas antes que a austeridade condene o futuro do país",data:"2026-11-18",dataFmt:"18 de novembro de 2026",url:"https://www.brasildefato.com.br/2026/11/18/o-fio-da-tesoura-o-ajuste-fiscal-os-limites-do-reformismo-e-a-urgencia-da-luta-de-classes/",img:"https://www.brasildefato.com.br/wp-content/uploads/2026/11/bianca-d458553e.webp",temas:["Ajuste fiscal","Trabalhadores"]},
+{veiculo:"Sul21",titulo:"A chantagem fiscal e o recado das ruas",sub:"O ajuste deve ser no andar de cima: a rua deu o recado em novembro e o Banco Central manteve o juro pornográfico",data:"",dataFmt:"Em breve",url:"",img:"",temas:["Ajuste fiscal","Trabalhadores"],soon:true}
+];
+function card(a){
+ const tags=a.temas.map(t=>`<span class="tag">${t}</span>`).join("");
+ if(a.soon) return `<article class="card soon item" data-tipo="artigo" data-veiculo="${a.veiculo}" data-temas="${a.temas.join("|")}" data-ano="" data-data=""><div class="soonbox">Em breve</div><div class="body"><div class="meta">${a.veiculo} · ${a.dataFmt}</div><h3>${a.titulo}</h3><p>${a.sub}</p><div class="tags">${tags}</div></div></article>`;
+ return `<article class="card item" data-tipo="artigo" data-veiculo="${a.veiculo}" data-temas="${a.temas.join("|")}" data-ano="${a.data.slice(0,4)}" data-data="${a.data}"><img src="${a.img}" alt="" loading="lazy"><div class="body"><div class="meta">${a.veiculo} · ${a.dataFmt}</div><h3>${a.titulo}</h3><p>${a.sub}</p><div class="tags">${tags}</div><a class="ler" href="${a.url}" target="_blank" rel="noopener">Ler no ${a.veiculo}</a></div></article>`;
+}
+function render(){
+ const v=document.getElementById('f-veiculo').value,t=document.getElementById('f-tema').value,y=document.getElementById('f-ano').value,o=document.getElementById('f-ordem').value,q=document.getElementById('f-busca').value.toLowerCase();
+ let list=artigos.filter(a=>(!v||v==='artigo'||a.veiculo===v)&&(!t||a.temas.includes(t))&&(!y||a.data.startsWith(y))&&(!q||(a.titulo+" "+a.sub+" "+a.temas.join(" ")).toLowerCase().includes(q)));
+ list.sort((a,b)=>o==="recente"?(b.data||"9999").localeCompare(a.data||"9999"):(a.data||"9999").localeCompare(b.data||"9999"));
+ document.getElementById('grid-bdf').innerHTML=list.filter(a=>a.veiculo==="Brasil de Fato").map(card).join("");
+ document.getElementById('grid-sul21').innerHTML=list.filter(a=>a.veiculo==="Sul21").map(card).join("");
+ document.querySelectorAll('section[data-section]').forEach(s=>{s.classList.toggle('hidden',!list.some(a=>a.veiculo===s.dataset.section))});
+ let total=list.length;
+ document.querySelectorAll('.item:not([data-veiculo])').forEach(el=>{
+   const ok=(!v||el.dataset.tipo===v)&&(!t||el.dataset.temas.split('|').includes(t))&&(!y||el.dataset.ano===y)&&(!q||el.textContent.toLowerCase().includes(q));
+   el.classList.toggle('hidden',!ok); if(ok)total++;
+ });
+ document.querySelectorAll('main section').forEach(sec=>{
+   const items=sec.querySelectorAll('.item');
+   if(items.length) sec.classList.toggle('hidden',![...items].some(i=>!i.classList.contains('hidden')));
+ });
+ document.getElementById('count').textContent=total+(total===1?" item":" itens");
+}
+document.querySelectorAll('.filters select,.filters input').forEach(el=>el.addEventListener('input',render));render();
+</script></body></html>
