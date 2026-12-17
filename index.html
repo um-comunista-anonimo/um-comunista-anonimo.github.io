@@ -39,6 +39,7 @@ section#sobre{background:#161616}
 footer{border-top:1px solid var(--line);padding:26px 20px;text-align:center;color:var(--muted);font-size:14px}
 .hidden{display:none!important}
 @media(max-width:560px){h1{font-size:29px}.grid{grid-template-columns:1fr}}
+#topo{position:fixed;right:22px;bottom:22px;width:52px;height:52px;border-radius:50%;border:2px solid #fff;background:var(--red);color:#fff;font-size:24px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s;z-index:20}#topo.mostrar{opacity:1;pointer-events:auto}#topo:hover{background:var(--red2)}
 </style></head><body>
 <header>
 <div class="sickle">☭</div>
@@ -101,4 +102,4 @@ function render(){
  document.getElementById('count').textContent=total+(total===1?" item":" itens");
 }
 document.querySelectorAll('.filters select,.filters input').forEach(el=>el.addEventListener('input',render));render();
-</script></body></html>
+</script><button id="topo" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button><script>const bt=document.getElementById("topo");addEventListener("scroll",()=>bt.classList.toggle("mostrar",scrollY>500));bt.onclick=()=>scrollTo({top:0,behavior:"smooth"});</script></body></html>
